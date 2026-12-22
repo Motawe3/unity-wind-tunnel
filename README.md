@@ -549,6 +549,7 @@ Still owed: cylinder cross-flow, sphere re-check with soft voxels tuned. Tracked
 |---|---|
 | [`docs/DESIGN.md`](docs/DESIGN.md) | Design intent: architecture decisions, the physics-core specification, validation status and the cross-file invariants that must stay in step. |
 | [`docs/IMPROVEMENT-PLAN.md`](docs/IMPROVEMENT-PLAN.md) | The work queue. Staged, resumable plan for closing the accuracy gap — each stage carries its own context, implementation notes and the measured baseline it must beat. |
+| [`docs/NEXT-STEPS.md`](docs/NEXT-STEPS.md) | Known issues found in review, with suggested fixes, how to check them and the order to do them in. |
 | [`docs/validation/`](docs/validation/) | Archived output of the validation harnesses. Every measured number quoted in this README and in `DESIGN.md` comes from one of these runs. |
 | [`CHANGELOG.md`](CHANGELOG.md) | Version history. |
 | [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md) | Model attributions, licences and the trademark notice. |
